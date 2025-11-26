@@ -1,0 +1,5 @@
+{
+  "name": "WakeUp ",
+  "description": "An intelligent alarm clock that requires you to complete cognitive tasks (Math, Typing, Memory, Chess) to turn off the alarm.",
+  "requestFramePermissions": []
+}
